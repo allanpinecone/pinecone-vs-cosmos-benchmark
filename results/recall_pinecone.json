@@ -1,0 +1,8 @@
+{
+  "system": "pinecone",
+  "num_queries": 1000,
+  "note": "self-id stripped from predictions; ground truth masks self.",
+  "recall@1": 0.722,
+  "recall@5": 0.7927999999999985,
+  "recall@10": 0.8374999999999956
+}

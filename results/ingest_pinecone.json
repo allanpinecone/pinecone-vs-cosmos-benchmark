@@ -1,0 +1,13 @@
+{
+  "system": "pinecone",
+  "method": "bulk_import_from_azure_blob",
+  "index": "vector-bench",
+  "namespace": "vectors",
+  "num_vectors": 1010951,
+  "elapsed_s": 528.0,
+  "throughput_vec_per_s": 1914.0,
+  "import_id": "4",
+  "source_uri": "https://hollyimportad7d22.blob.core.windows.net/import/dataset",
+  "started_at": "2026-05-13T18:59:09Z",
+  "finished_at": "2026-05-13T19:07:57Z"
+}

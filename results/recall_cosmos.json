@@ -1,0 +1,8 @@
+{
+  "system": "cosmos",
+  "num_queries": 1000,
+  "note": "self-id stripped from predictions; ground truth masks self.",
+  "recall@1": 0.786,
+  "recall@5": 0.8101999999999993,
+  "recall@10": 0.8224999999999991
+}

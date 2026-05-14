@@ -1,0 +1,20 @@
+{
+  "system": "cosmos_nosql_diskann",
+  "method": "async_parallel_4proc + remediation",
+  "database": "bench",
+  "container": "vectors",
+  "num_vectors": 1010951,
+  "elapsed_s": 3433.9,
+  "elapsed_breakdown_s": {
+    "parallel_4proc": 2814.8,
+    "remediation_missing_5.7pct": 619.1
+  },
+  "throughput_vec_per_s": 294.4,
+  "throughput_provisioned_max_RU_s": 100000,
+  "max_concurrent_per_proc": 150,
+  "num_processes": 4,
+  "notes": [
+    "Initial parallel pass left ~5.7% (57,436) docs missing (likely 429 throttling errors silently swallowed in fast path). Remediation pass with explicit 429-retry recovered them.",
+    "Final container row count verified at 1,010,951 via SELECT COUNT(1)."
+  ]
+}
